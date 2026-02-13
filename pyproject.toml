@@ -1,0 +1,14 @@
+[project]
+name = "repodocgen"
+version = "0.1.0"
+description = "Generate MkDocs documentation for any GitHub repository"
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12.0",
+  "rich>=13.0.0",
+  "openai>=1.0.0",
+  "python-dotenv>=1.0.0"
+]
+
+[project.scripts]
+repodocgen = "repodocgen.cli:app"

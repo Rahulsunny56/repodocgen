@@ -1,0 +1,17 @@
+site_name: Retail Postgres ETL and MLflow Setup
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+nav:
+  - Overview: index.md
+  - Setup: setup.md
+  - Repo Structure: repo-structure.md
+  - Architecture: architecture.md
